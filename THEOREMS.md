@@ -2,7 +2,7 @@
 
 The quoted statements and page numbers below document the original preprint. For the revised paper, see [four supplemental checks](audit/ManuscriptChecks.lean). Theorem 3.1 now explicitly assigns the two equal masses to the symmetrized law. When both the radius and the norm of q equal one, the original law is a point mass.
 
-Numbers use the shared section counter in the corrected source. Pages refer to the supplied PDF. The namespace is `AntipodalAffinity`. The expandable inventory below gives the hypotheses, conclusions and dependencies. See [Verification](AntipodalAffinity/Verification.lean) for the axiom checks.
+The namespace is `AntipodalAffinity`. The expandable inventory below gives the hypotheses, conclusions and dependencies. See [Verification](AntipodalAffinity/Verification.lean) for the axiom checks.
 
 | Result | Title | Declaration | Module | Status | Qualification |
 |---|---|---|---|---|---|

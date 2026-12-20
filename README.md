@@ -6,11 +6,11 @@ Lean 4 formalization of *Antipodal Reversal Affinity on the Sphere: Exact Moment
 
 This repository checks the paper’s mathematical results in Lean. All 15 numbered results are proved. Thirteen use the stated formulation. Theorem 4.1 and Proposition 5.3 use a representative of a feasible moment pair, justified by Lemma 2.1. The Section 8 factor-of-three comparison and the unnumbered Section 9 claims on attainment, strictness and equiangular sampling are also proved.
 
-The [correspondence table](THEOREMS.md) links each result to its declarations and gives the exact source statements. See the [verification record](VERIFICATION.md) for build results, two wording qualifications and the independent proof of the quadratic upper bound.
+The [correspondence table](THEOREMS.md) links each result to its declarations and gives the exact source statements. See the [verification record](VERIFICATION.md) for build results, the axiom audit and the independent proof of the quadratic upper bound.
 
 ### Version 2 of the paper
 
-The [supplemental Lean file](audit/ManuscriptChecks.lean) proves four additional statements for the revised manuscript. It verifies the change of reference measure in Section 2, the point mass at the degenerate endpoint of Theorem 3.1, and the formulations of Theorem 4.1 and Proposition 5.3 with the prescribed moment pair as input. The [Linux audit](audit/Audit.md) includes the combined axiom scan, replay instructions and build logs. The archived manuscript excerpts in THEOREMS.md and the original verification reports refer to the earlier wording. Result numbers are unchanged.
+The [supplemental Lean file](audit/ManuscriptChecks.lean) proves four additional statements for the revised manuscript. It verifies the change of reference measure in Section 2, the point mass at the degenerate endpoint of Theorem 3.1, and the formulations of Theorem 4.1 and Proposition 5.3 with the prescribed moment pair as input. The result numbers are unchanged.
 
 ## Reproduce
 
@@ -28,6 +28,6 @@ An uncached installation needs network access. The cache command fetches precomp
 
 ## Credit and scope
 
-OpenAI Codex produced the Lean proofs and correspondence notes from the supplied corrected LaTeX and PDF. Lean checks the formal statements. Reviewers can use the table to assess their correspondence with the paper. No physical interpretation, empirical claim or claim of priority is certified.
+The Lean proofs and correspondence table were developed with OpenAI Codex. Lean checks the formal statements. Reviewers can use the table to assess their correspondence with the paper. No physical interpretation, empirical claim or claim of priority is certified.
 
 Use [CITATION.cff](CITATION.cff) for the software citation. Cite the exact archived software release used and the paper separately. The DOI in the references field identifies the paper across versions.
