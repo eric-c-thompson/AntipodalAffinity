@@ -1,33 +1,32 @@
-# AntipodalAffinity
+# Antipodal Reversal Affinity on the Sphere: Exact Moment-Fiber Ranges, Rigidity, and Recovery
 
-Lean 4 formalization of *Antipodal Reversal Affinity on the Sphere: Exact Moment-Fiber Ranges, Rigidity, and Recovery* by [Eric C. Thompson](https://orcid.org/0009-0001-4127-1742), ORCID 0009-0001-4127-1742. [Paper, all versions](https://doi.org/10.5281/zenodo.24522272) · [Original preprint](https://doi.org/10.5281/zenodo.24522273)
+**Author:** [Eric C. Thompson](https://orcid.org/0009-0001-4127-1742)
 
-## Coverage
+[![Paper](https://img.shields.io/badge/Paper-Zenodo-blue)](https://doi.org/10.5281/zenodo.24522272)
+![Research](https://img.shields.io/badge/Research-Mathematics-blue)
+![Lean 4](https://img.shields.io/badge/Lean_4-Formalization_complete-brightgreen)
 
-This repository checks the paper’s mathematical results in Lean. All 15 numbered results are proved. Thirteen use the stated formulation. Theorem 4.1 and Proposition 5.3 use a representative of a feasible moment pair, justified by Lemma 2.1. The Section 8 factor-of-three comparison and the unnumbered Section 9 claims on attainment, strictness and equiangular sampling are also proved.
+## Formal Verification — Lean 4
 
-The [correspondence table](THEOREMS.md) links each result to its declarations and gives the exact source statements. See the [verification record](VERIFICATION.md) for build results, the axiom audit and the independent proof of the quadratic upper bound.
+The Lean 4 formalization of *Antipodal Reversal Affinity on the Sphere* is complete and has passed verification on Windows and Linux.
 
-### Version 2 of the paper
+**Verification results**
 
-The [supplemental Lean file](audit/ManuscriptChecks.lean) proves four additional statements for the revised manuscript. It verifies the change of reference measure in Section 2, the point mass at the degenerate endpoint of Theorem 3.1, and the formulations of Theorem 4.1 and Proposition 5.3 with the prescribed moment pair as input. The result numbers are unchanged.
+- **15 of 15 numbered manuscript results** verified, along with the factor-of-three comparison in Section 8.
+- **21 Lean modules** successfully built with Lean 4.24.0 and Mathlib.
+- **75 named declarations** and **4 supplemental proofs** audited for axiom dependencies.
+- **1,180 compiled constants** scanned. Only `propext`, `Classical.choice`, and `Quot.sound` appeared.
+- **1,177 constants** replayed through Lean’s kernel, excluding three compiler-generated recursion helpers.
 
-## Reproduce
+The paper determines the full range of antipodal affinity for a prescribed mean and second-moment matrix. On the two-dimensional sphere, even smooth densities that match every uniform moment through any fixed finite degree can attain every affinity from zero to one. The recovery theorems quantify how a bound on angular Dirichlet energy limits that range.
 
-Install Git and [elan](https://github.com/leanprover/elan). Extract the ZIP into an empty directory. Run these commands from the directory containing `lakefile.toml`. Elan selects Lean 4.24.0 from `lean-toolchain`. Mathlib is pinned to `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. Keep `lake-manifest.json` to retain the other dependency pins.
+### Access the formalization
 
-```sh
-lean --version
-lake exe cache get
-lake build
-lake env lean AntipodalAffinity/Verification.lean
-lake env lean audit/ManuscriptChecks.lean
-```
+- [Lean 4 source code](AntipodalAffinity/)
+- [Verification report and reproduction instructions](VERIFICATION.md)
+- [Theorem correspondence](THEOREMS.md)
+- [Supplemental proofs for the revised manuscript](audit/ManuscriptChecks.lean)
+- [Paper on Zenodo](https://doi.org/10.5281/zenodo.24522272) · [Original preprint](https://doi.org/10.5281/zenodo.24522273)
+- [Software citation](CITATION.cff)
 
-An uncached installation needs network access. The cache command fetches precompiled dependencies. The root imports [Verification](AntipodalAffinity/Verification.lean), which imports every proof module. The final two commands report dependencies for the original 75 declarations and the four supplements, respectively. The expected axioms are `propext`, `Classical.choice` and `Quot.sound`. Multiple declarations can belong to one manuscript result.
-
-## Credit and scope
-
-The Lean proofs and correspondence table were developed with OpenAI Codex. Lean checks the formal statements. Reviewers can use the table to assess their correspondence with the paper. No physical interpretation, empirical claim or claim of priority is certified.
-
-Use [CITATION.cff](CITATION.cff) for the software citation. Cite the exact archived software release used and the paper separately. The DOI in the references field identifies the paper across versions.
+The Lean proofs and correspondence table were developed with OpenAI Codex. Verification covers the mathematical statements and does not establish a physical interpretation of the affinity.
