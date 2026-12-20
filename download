@@ -1,0 +1,9 @@
+.lake/
+*.olean
+*.ilean
+*.trace
+*.olean.*
+*.log
+.DS_Store
+Thumbs.db
+!audit/*.log

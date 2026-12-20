@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this software release and the associated mathematical paper separately."
+title: "AntipodalAffinity, Lean 4 formalization of Antipodal Reversal Affinity on the Sphere"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Thompson
+    given-names: "Eric C."
+    orcid: "https://orcid.org/0009-0001-4127-1742"
+abstract: >-
+  Lean 4 and Mathlib proofs for all 15 numbered results of Antipodal Reversal
+  Affinity on the Sphere and the factor-of-three comparison in Section 8.
+  Includes four supplemental proofs, a statement inventory and reproducible
+  verification checks. The formalization was developed with OpenAI Codex.
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - spherical moments
+  - Hellinger affinity
+references:
+  - type: generic
+    title: "Antipodal Reversal Affinity on the Sphere: Exact Moment-Fiber Ranges, Rigidity, and Recovery"
+    authors:
+      - family-names: Thompson
+        given-names: "Eric C."
+        orcid: "https://orcid.org/0009-0001-4127-1742"
+    doi: "10.5281/zenodo.24522272"

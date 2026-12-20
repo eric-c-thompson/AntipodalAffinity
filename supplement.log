@@ -1,0 +1,4 @@
+'AntipodalAffinity.affinityReference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalAffinity.rangeForPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalAffinity.stabilityForPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalAffinity.degenerateEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
